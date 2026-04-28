@@ -1,0 +1,24 @@
+{
+  "name": "x402-migration-sandbox",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "track-a:server": "node track-a/server.js",
+    "track-a:client": "node track-a/client.js",
+    "track-b:server": "node track-b/server.js",
+    "track-b:client": "node track-b/client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@x402/axios": "^2.11.0",
+    "@x402/evm": "^2.11.0",
+    "@x402/express": "^2.11.0",
+    "axios": "^1.15.2",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "viem": "^2.48.4"
+  }
+}
